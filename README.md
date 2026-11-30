@@ -12,7 +12,7 @@ Every contributor has different backgrounds, interests, and experiences with For
 
 We give ourselves these guidelines to collaborate and contribute to Foreman documentation more efficiently.
 It helps everyone to set expectations, communicate conventions, and ensures happy collaborative work across organizations and backgrounds.
-We respect each others time and energy spent on Foreman documentation.
+We respect each other's time and energy spent on Foreman documentation.
 
 Familiarize yourself with [CONTRIBUTING](CONTRIBUTING.md) before you start contributing.
 
