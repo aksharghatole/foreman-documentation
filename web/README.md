@@ -29,5 +29,9 @@ To edit the main menu, update `content/js/nav.js`. The shared
 `bundle exec nanoc live` and refresh the browser to preview the change, or run
 `bundle exec nanoc compile` to regenerate the static site output.
 
-To test full site with guides, use the Makefile in the root directory.
-See [README](../README.md) for more information.
+To test the full site with guides, run `make html serve` from the repository root.
+This builds the HTML guides and serves them together with the static site at
+`http://localhost:5000`. For a faster single-guide preview, run
+`make build-foreman-el serve` instead. Set `PORT=5008` before either command
+to use a different port. See the [root README](../README.md) for prerequisites
+and other build targets.
