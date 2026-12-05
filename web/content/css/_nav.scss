@@ -47,12 +47,27 @@ nav .nav-menu {
 nav .nav-item {
   display: inline-block;
 }
-nav .nav-item > a {
+nav .nav-item > a,
+nav .nav-item > .dropdown-toggle {
   display: inline-block;
   padding: 0 2.5em;
   line-height: 70px;
   color: #fff;
   text-decoration: none;
+}
+nav .dropdown-toggle {
+  padding: 0 2.5em;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  line-height: 70px;
+  cursor: pointer;
+}
+nav a:focus-visible,
+nav button:focus-visible {
+  outline: 3px solid #ffbf47;
+  outline-offset: -3px;
 }
 nav .dropdown {
   position: relative;
@@ -173,8 +188,11 @@ nav.opened .btn-hamburger span:nth-child(3) {
   nav.opened .nav-menu {
     bottom: 0;
   }
-  nav .nav-item > a {
+  nav .nav-item > a,
+  nav .nav-item > .dropdown-toggle {
     display: block;
+    width: 100%;
+    text-align: left;
   }
   nav .dropdown-menu {
     position: relative;
